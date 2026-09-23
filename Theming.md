@@ -86,7 +86,8 @@ here. The rofi variants are **bundled** under `scripts/rofi/variants/` and
 > Some Theme Manager pages are **dotfiles-owned**: `sddm/update.sh`,
 > wallpaper-colours and icon colouring need the full hyprtk tree
 > (`PORTABILITY.md:160`). The bar toasts "not found" rather than crashing when a
-> helper is absent.
+> helper is absent. The dotfiles' pywal pipeline is documented in the
+> **[hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki/Theming-and-pywal16)**.
 
 ---
 

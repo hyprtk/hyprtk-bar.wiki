@@ -74,7 +74,8 @@ runs (`install.sh:611`).
 | `--help` | Usage |
 
 `--wal-only` is what the hyprtk dotfiles' `1-install.sh` calls early, before its
-own pywal init steps and the later full bar install.
+own pywal init steps and the later full bar install
+([hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki/Installation)).
 
 ### Optional feature binaries (`EXTRAS`)
 The extras install the subprocess tools each feature uses — NetworkManager,

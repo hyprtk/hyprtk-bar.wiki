@@ -6,7 +6,9 @@ event socket, so it will not run under GNOME/KDE/X11/sway
 (`PORTABILITY.md:3`).
 
 This page scopes what it takes to install the bar on a non-Arch distro, and what
-still assumes Arch or the full hyprtk dotfiles tree.
+still assumes Arch or the full hyprtk dotfiles tree. (The dotfiles' own
+cross-distro story is in the
+**[hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki/Supported-Distributions)**.)
 
 ---
 

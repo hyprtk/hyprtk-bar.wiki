@@ -76,6 +76,18 @@ See **[Installation](Installation)** for flags, autostart and uninstall.
 
 ---
 
+## Companion wikis
+
+hyprtk-bar is part of the hyprtk desktop suite. The full desktop installer and
+Hyprland configuration are documented in the companion wiki:
+
+| Project | What it is | Docs |
+| --- | --- | --- |
+| **hyprtk dots** | The any-distro Hyprland installer + desktop config that installs and autostarts the bar | **[hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki)** |
+| **hyprtk-usb** | Write a hyprtk ISO to a USB stick (+ persistence) | [repository ↗](https://github.com/hyprtk/hyprtk-usb) |
+
+---
+
 ## Requirements
 
 - A **Hyprland** session (the bar drives `hyprctl` + the Hyprland event socket)

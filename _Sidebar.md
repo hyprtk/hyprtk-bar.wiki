@@ -21,3 +21,7 @@
 - [Installer Internals](Installer-Internals)
 - [Bundling](Bundling)
 - [Development](Development)
+
+**Companion wikis**
+- [hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki)
+- [hyprtk-usb repo ↗](https://github.com/hyprtk/hyprtk-usb)

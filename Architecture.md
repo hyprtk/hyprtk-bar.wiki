@@ -2,7 +2,9 @@
 
 hyprtk-bar is a **single long-running GTK process** that draws one layer-shell
 surface per monitor. This page is the principal-level map of how it is built.
-For the install side see **[Installer Internals](Installer-Internals)**.
+For the install side see **[Installer Internals](Installer-Internals)**; for how
+the hyprtk dotfiles install, vendor and autostart it, see the
+**[hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki)**.
 
 ---
 

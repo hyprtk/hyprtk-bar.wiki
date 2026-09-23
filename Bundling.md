@@ -5,6 +5,9 @@ dotfiles tree (or third-party installs) for its feature scripts. This page
 describes what is vendored and how it resolves. The working plan is in
 [`BUNDLING.md`](https://github.com/hyprtk/hyprtk-bar/blob/main/BUNDLING.md).
 
+> For how the dotfiles vendor the bar in the other direction, see
+> **[hyprtk-bar in the hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki/hyprtk-bar)**.
+
 ---
 
 ## Two axes
