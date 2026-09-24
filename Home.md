@@ -21,6 +21,7 @@ all themed live from your **pywal16** palette.
 | **System tray** | Full StatusNotifier (SNI) support, native `com.canonical.dbusmenu` menus |
 | **Quick settings** | Wi-Fi / Bluetooth / volume / brightness flyout |
 | **System monitor** | Mission-Center-style dialog with live CPU/RAM/disk/network/GPU graphs |
+| **Desktop widgets** | Free-floating clock, weather, audio visualizer, hard disks, network, CPU/RAM and system info — drag to place, snap into groups, never overlay the bar |
 | **Multi-monitor** | One bar per monitor, each with its own active workspace |
 
 ---
@@ -63,6 +64,7 @@ See **[Installation](Installation)** for flags, autostart and uninstall.
 | **[Notifications](Notifications)** | The built-in notification daemon and centre |
 | **[System Tray](System-Tray)** | StatusNotifier items and native DBusMenu |
 | **[Panels](Panels)** | Quick settings, system monitor, calendar, clipboard, window title |
+| **[Desktop Widgets](Desktop-Widgets)** | Free-floating clock / weather / visualizer / disks / network / CPU-RAM / sysinfo, snapping and placement |
 | **[Settings Window](Settings-Window)** | The live settings dialogue, tab by tab |
 | **[Troubleshooting](Troubleshooting)** | Common problems and fixes |
 

@@ -36,6 +36,13 @@ GTK CSS for the pill, chips, task buttons, popups and menus.
 
 ---
 
+## Desktop widgets
+
+Desktop widgets follow the **pywal** palette by default, whatever the bar's own
+`theme.source` is — `resolve_widget_palette` pulls the live wallpaper colours
+(`src/hyprtk_bar/desktop/theme.py:1`). A widget can still pin its own
+`background` / `foreground` / `accent`. See **[Desktop Widgets](Desktop-Widgets)**.
+
 ## Imported themes
 
 A theme is a folder with a `style.css` (usually plus a `colors.css`) in the

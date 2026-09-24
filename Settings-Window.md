@@ -21,6 +21,7 @@ The window is frameless and draggable by its header; **`Esc` closes it**
 | **Menu** | Start menu: enabled, layout, position, alignment, gaps, *Follow hyprtk-bar* | `bar_settings.py:281` |
 | **Quicklinks** | Quick-link buttons, glyph font/colour/size | `bar_settings.py:282` |
 | **Modules** | Show/hide each module, assign it to left / center / right, reorder | `bar_settings.py:283` |
+| **Widgets** | Enable the desktop widgets and configure each one (clock, weather, visualizer, disk, network, resources, sysinfo): layer, position, margins, size, opacity, colours, **snap group / axis / order**, and widget-specific options | `bar_settings.py` |
 
 The **Modules** tab is how you rearrange the bar — no config-file surgery and no
 drag-and-drop (`README.md:13`). There is also a **Reset layout** action to restore

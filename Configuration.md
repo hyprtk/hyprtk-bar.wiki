@@ -128,6 +128,29 @@ The `menu` and `arcmenu` blocks have their own pages: **[Menus](Menus)**.
 
 ---
 
+## Desktop widgets
+
+The `widgets` block configures the free-floating **desktop widgets**, which are
+separate from the bar's modules — `clock`, `weather`, `visualizer`, `disk`,
+`network`, `resources` and `sysinfo`. Each widget has `enabled`, `layer`
+(`background` / `bottom` / `top`), `position` (a 9-way anchor or `free`),
+`margin_x` / `margin_y`, `width` / `height` (0 = auto), `opacity`, `radius`,
+`padding`, `background` / `foreground` / `accent`, `scale`, and the snap keys
+`snap_group` / `snap_axis` / `snap_order`, plus its own widget-specific keys.
+
+```jsonc
+"widgets": {
+  "enabled": true,
+  "clock":   { "enabled": true,  "position": "top-right", "style": "dials" },
+  "weather": { "enabled": true,  "position": "top-left", "city": "London" },
+  "disk":    { "enabled": false, "position": "bottom-left", "drives_max": 3 }
+}
+```
+
+Full schema, placement, snapping and bar avoidance: **[Desktop Widgets](Desktop-Widgets)**.
+
+---
+
 ## Full default config
 
 <details>

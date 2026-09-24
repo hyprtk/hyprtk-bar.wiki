@@ -22,6 +22,7 @@ flowchart TD
     IPC --> W2["BarWindow (other monitor)"]
     MAIN --> ARC["ArcMenuWindow<br>(SIGUSR2)"]
     MAIN --> MENU["MenuWindow<br>(SIGUSR1)"]
+    MAIN --> WM["DesktopWidgetManager<br>(widget surfaces)"]
     W1 --> BAR["Bar: left | center | right"]
     W1 --> WD["surface watchdog<br>(self-heal)"]
 ```
@@ -37,6 +38,10 @@ flowchart TD
 - **Overlays are owned by the process** — the arc menu and start menu are created
   here (when enabled) and toggled by signals, not spawned as separate processes
   (`src/hyprtk_bar/__main__.py:148`, `src/hyprtk_bar/__main__.py:165`).
+- **Desktop widgets** — a `DesktopWidgetManager` builds one free-floating
+  layer-shell surface per enabled widget, diffing the config on reload and
+  laying out snap groups; see **[Desktop Widgets](Desktop-Widgets)**
+  (`src/hyprtk_bar/desktop/manager.py:1`).
 
 ### Signals
 
@@ -48,6 +53,11 @@ flowchart TD
 | `SIGHUP` | toggle the clipboard history dialogue (`__main__.py:190`) |
 
 The toggle scripts from **[Installation](Installation)** simply deliver these.
+
+Desktop-widget moving is **not** a signal: `Super + Shift + left mouse` runs
+`hyprtk-bar-widget-move.sh`, which writes `start` / `stop` to a control FIFO the
+bar watches (`src/hyprtk_bar/desktop/control.py:1`) — GLib signal sources accept
+only a fixed set of signals, so a FIFO carries the move commands.
 
 ### The surface watchdog
 
@@ -153,6 +163,14 @@ src/hyprtk_bar/
 │   ├── apps.py        .desktop scan, categories, search, launch
 │   ├── theme.py       menu CSS assembly
 │   └── config.py      menu config block read/write
+├── desktop/           desktop widgets (own layer-shell surfaces)
+│   ├── base.py        DesktopWidgetWindow — surface, placement, snap, theming
+│   ├── manager.py     build/reload, snap groups, drag, usable-area clamping
+│   ├── control.py     Super+Shift widget-move FIFO
+│   ├── theme.py       per-widget, scale-aware scoped CSS
+│   ├── sampled.py     SampledWidget base (periodic sample + render)
+│   ├── clock.py / clock_theme.py / weather.py / visualizer.py
+│   └── disk.py / network.py / resources.py / sysinfo.py
 ├── ipc.py             hyprctl queries + Hyprland event socket
 ├── popup.py           layer-shell popups (calendar, previews, panels)
 ├── dbusmenu.py        com.canonical.dbusmenu client

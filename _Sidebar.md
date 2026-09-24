@@ -14,6 +14,7 @@
 - [Notifications](Notifications)
 - [System Tray](System-Tray)
 - [Panels](Panels)
+- [Desktop Widgets](Desktop-Widgets)
 - [Settings Window](Settings-Window)
 - [Troubleshooting](Troubleshooting)
 
