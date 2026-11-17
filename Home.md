@@ -1,5 +1,11 @@
 # hyprtk-bar
 
+> **Retired.** This GTK3 bar is no longer part of the desktop; the
+> current bar is **hyprtk-bar-qt** (Qt6/QML on Quickshell) —
+> [wiki ↗](https://github.com/hyprtk/hyprtk-bar-qt/wiki) ·
+> [repository ↗](https://github.com/hyprtk/hyprtk-bar-qt).
+
+
 **A modern, feature-complete taskbar for the Hyprland Wayland compositor** — built
 with GTK3 and the layer-shell protocol. hyprtk-bar is the centrepiece of the
 hyprtk desktop: it hosts app launchers, workspaces, a task list, system
@@ -102,3 +108,23 @@ Hyprland configuration are documented in the companion wiki:
 ## License
 
 GPL-2.0 — see [LICENSE](https://github.com/hyprtk/hyprtk-bar/blob/main/LICENSE).
+
+---
+
+## Part of the hyprtk suite
+
+hyprtk is one desktop kept in seven repositories — this wiki documents one of
+them, and every project installs or configures part of the same pywal-themed,
+Arch-first Hyprland setup:
+
+| project | what it is |
+| --- | --- |
+| [**dotfiles**](https://github.com/hyprtk/dotfiles) | the desktop itself: the any-distro installer, the Hyprland Lua config, themes and 60+ scripts |
+| [**hyprtk-bar-qt**](https://github.com/hyprtk/hyprtk-bar-qt) | the Qt6/QML (Quickshell) bar: launcher, notifications, tray, quick settings, desktop widgets |
+| [**hyprtk-fm**](https://github.com/hyprtk/hyprtk-file-manager) | the Qt6/QML file manager — default for `Super+F` and `inode/directory` |
+| [**hyprtk-editor**](https://github.com/hyprtk/hyprtk-editor) | the Qt Quick text editor — default for `text/plain` and `text/markdown` |
+| [**config-manager**](https://github.com/hyprtk/hyprtk-hyprland-config-manager) | the Hyprland settings GUI, opened from the bar's Settings |
+| [**hyprtk-usb**](https://github.com/hyprtk/hyprtk-usb) | writes a hyprtk ISO to a USB stick, with optional persistence |
+| [**Hyprtk-ISO-Creator**](https://github.com/hyprtk/Hyprtk-ISO-Creator) | builds the installable ISO: `airootfs`, package lists, first-run seed |
+
+Wikis: [dots wiki](https://github.com/hyprtk/dotfiles/wiki) · [bar-qt wiki](https://github.com/hyprtk/hyprtk-bar-qt/wiki) · [file-manager wiki](https://github.com/hyprtk/hyprtk-file-manager/wiki)
