@@ -1,5 +1,7 @@
 # Installer Internals
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 `install.sh` is a single ~650-line bash script that installs hyprtk-bar on any
 supported distribution. This page explains its structure. For the *results* see
 **[Portability](Portability)**; for the user-facing side see
@@ -15,7 +17,7 @@ flowchart TD
     B --> C{"--dry-run?"}
     C -->|yes| D["report requirements, exit"]
     C -->|no| E["install DEPS<br>(GI typelibs + Python bindings)"]
-    E --> F["check gtk-layer-shell >= 0.9"]
+    E --> F["check gtk4-layer-shell &gt;= 1.0"]
     F --> G["install EXTRAS<br>(feature binaries)"]
     G --> H["--wal-only? → provision wal, exit"]
     H --> I["Nerd font · themes · wallpapers"]
@@ -52,10 +54,10 @@ Two associative arrays drive installation:
 
 - `typelib_present` scans the GI repository dirs for a typelib
   (`install.sh:157`).
-- `deps_ok` requires **`Gtk-3.0`**, **`GtkLayerShell-0.1`** *and* **`xlib-2.0`** —
+- `deps_ok` requires **`Gtk-4.0`**, **`Gtk4LayerShell-1.0`** *and* **`xlib-2.0`** —
   the last is needed to import Gtk at all (PyGObject pulls GDK's GdkX11 in)
   (`install.sh:168`).
-- `layer_shell_new_enough` imports `GtkLayerShell` and requires **≥ 0.9**;
+- `layer_shell_new_enough` imports `Gtk4LayerShell` and requires **≥ 1.0**;
   `warn_layershell` prints the source-build steps otherwise
   (`install.sh:186`, `install.sh:190`).
 - `run_root` uses `sudo` (or runs directly as root) (`install.sh:199`).

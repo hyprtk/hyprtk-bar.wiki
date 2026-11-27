@@ -1,5 +1,7 @@
 # Menus
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 hyprtk-bar has two launchers built into the bar process — the **start menu**
 (the former standalone `hyprtk-menu`) and the **arc menu** (the former
 `hyprtk-arc-menu`). Both are owned by the bar, themed from its palette, and

@@ -1,5 +1,7 @@
 # Notifications
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 hyprtk-bar ships its **own notification daemon**. It owns the
 `org.freedesktop.Notifications` bus name and renders desktop notifications as
 floating toasts — **no separate daemon needed** (`README.md:24`,

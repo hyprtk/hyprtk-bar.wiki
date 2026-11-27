@@ -1,5 +1,7 @@
 # System Tray
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 The tray implements the **StatusNotifier (SNI)** spec and renders registered
 StatusNotifier items as icons in the bar (`README.md:27`).
 

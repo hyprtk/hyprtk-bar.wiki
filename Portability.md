@@ -1,5 +1,7 @@
 # Portability
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 hyprtk-bar targets **Hyprland sessions on any Linux distribution**. It is **not**
 cross-compositor — the bar drives Hyprland through `hyprctl` and the Hyprland
 event socket, so it will not run under GNOME/KDE/X11/sway
@@ -29,9 +31,9 @@ The bar's dependencies split into **three layers** (`PORTABILITY.md:10`):
 
 | Typelib | Used by |
 | --- | --- |
-| `Gtk-3.0` | everything |
-| `Gdk-3.0` | windows / pixbuf |
-| `GtkLayerShell-0.1` | layer-shell anchoring |
+| `Gtk-4.0` | everything |
+| `Gdk-4.0` | windows / pixbuf |
+| `Gtk4LayerShell-1.0` | layer-shell anchoring |
 | `GLib-2.0` | proc / GObject |
 | `Pango-1.0` | font + glyph sizing |
 | `GdkPixbuf-2.0` | themer image handling |
@@ -116,8 +118,8 @@ container per family to keep these rows honest — see
 
 | Dep | pacman | Debian/Ubuntu | Fedora | openSUSE | Void | Alpine |
 | --- | --- | --- | --- | --- | --- | --- |
-| GTK3 typelib | `gtk3` | `gir1.2-gtk-3.0` | `gtk3` | `typelib-1_0-Gtk-3_0` | `gtk+3` | `gtk+3.0` |
-| layer-shell | `gtk-layer-shell` | `gir1.2-gtklayershell-0.1` | `gtk-layer-shell` | `gtk-layer-shell` | `gtk-layer-shell` | `gtk-layer-shell` |
+| GTK4 typelib | `gtk4` | `gir1.2-gtk-4.0` | `gtk4` | `typelib-1_0-Gtk-4_0` | `gtk4-devel` | `gtk4.0-dev` |
+| layer-shell | `gtk4-layer-shell` | *(source build — see below)* | `gtk4-layer-shell` | `typelib-1_0-Gtk4LayerShell-1_0` | `gtk4-layer-shell-devel` | `gtk4-layer-shell-dev` |
 | PyGObject | `python-gobject` | `python3-gi` + `python3-gi-cairo` | `python3-gobject` | `python3-gobject` + `python3-gobject-Gdk` | `python3-gobject` | `py3-gobject3` |
 | venv tooling | built-in | `python3-venv` + `python3-pip` | `python3-pip` | built-in | built-in | `py3-pip` + `py3-virtualenv` |
 
@@ -139,11 +141,18 @@ therefore **never pip-installs them**; it uses the package manager's copies and
 runs in a `--system-site-packages` venv. No compiler is required anywhere
 (`PORTABILITY.md:140`).
 
-### gtk-layer-shell age
-Every family packages `gtk-layer-shell`, but older LTS releases ship ancient
-versions. Use **≥ 0.9**. Families below it: Debian ≤ 12 (0.8.0), Ubuntu ≤ 24.04
-(0.8.2; 20.04 ships 0.1.0, unusable), Fedora ≤ 40, openSUSE Leap 15.x, Alpine
-≤ 3.20, nixpkgs ≤ 24.05 (`PORTABILITY.md:172`).
+### gtk4-layer-shell
+The bar anchors with the **GTK4** layer-shell namespace (`Gtk4LayerShell-1.0`)
+and needs **≥ 1.0**. Most families package it; **Debian and Ubuntu ≤ 24.04 have
+no GI package at all**, so the standalone installer warns and points at a source
+build, while the suite's multi-distro installer builds it with
+`-Dintrospection=true`:
+
+```bash
+git clone https://github.com/wmww/gtk4-layer-shell
+cd gtk4-layer-shell && meson setup build -Dintrospection=true \
+  && ninja -C build && sudo ninja -C build install
+```
 
 ### `~/hyprtk/...` assumptions
 Several paths assume the full hyprtk dotfiles at `~/hyprtk`, not a standalone bar
@@ -161,7 +170,7 @@ detect the package manager (pacman, apt, dnf, zypper, xbps, apk, emerge, nix)
 ## Remaining work
 
 1. `yum` (RHEL/CentOS 7) detection is folded into `dnf`.
-2. Auto-build `gtk-layer-shell` when it is present but < 0.9 (currently warns).
+2. Auto-build `gtk4-layer-shell` when it is present but < 1.0 (currently warns).
 3. Validate the Void/Alpine `-devel`/`-dev` and openSUSE `typelib-1_0-*` names
    via the CI matrix (`PORTABILITY.md:186`).
 

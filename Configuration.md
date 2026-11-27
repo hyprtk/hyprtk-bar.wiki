@@ -1,5 +1,7 @@
 # Configuration
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 Configuration lives in **`~/.config/hyprtk-bar/config.json`**. It is created with
 sane defaults on first run, and the **[Settings Window](Settings-Window)** edits
 it for you — but you can hand-edit it and pick *Reload config* from the bar's

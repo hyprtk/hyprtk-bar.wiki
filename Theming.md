@@ -1,5 +1,7 @@
 # Theming
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 hyprtk-bar re-themes itself live. One wallpaper drives the whole palette via
 **pywal16**, and the bar follows it with **zero restart** (`README.md:16`).
 

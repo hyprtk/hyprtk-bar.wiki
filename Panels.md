@@ -1,5 +1,7 @@
 # Panels
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 Several modules open a **panel** or **popup** when clicked. They are layer-shell
 surfaces (from `src/hyprtk_bar/popup.py`) clamped to the bar's monitor, so they
 never spill onto another screen (`README.md:413`).

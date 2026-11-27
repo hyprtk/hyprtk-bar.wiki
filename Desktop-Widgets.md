@@ -1,5 +1,7 @@
 # Desktop Widgets
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 Desktop widgets are **free-floating layer-shell surfaces owned by the bar
 process** — think conky panels, independent of the bar's own modules. Each has
 its own placement, size, opacity and theming, is enabled/disabled on its own, and

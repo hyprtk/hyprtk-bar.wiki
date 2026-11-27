@@ -1,6 +1,10 @@
 # Development
 
-hyprtk-bar is a Python (PyGObject/GTK3) application. This page covers running it
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
+hyprtk-bar is a Python (PyGObject/GTK4) application — GTK3 was the starting
+point, and a `HYPRTK_GTK=3` escape hatch survived the port, but GTK4 is the
+target. This page covers running it
 from source, the CI matrix and how to contribute.
 
 ---

@@ -1,5 +1,7 @@
 # Bundling
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 hyprtk-bar aims to be **self-contained** — it should not depend on the `~/hyprtk`
 dotfiles tree (or third-party installs) for its feature scripts. This page
 describes what is vendored and how it resolves. The working plan is in

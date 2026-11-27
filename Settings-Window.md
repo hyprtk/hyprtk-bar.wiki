@@ -1,5 +1,7 @@
 # Settings Window
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 The floating settings window is the GUI for `~/.config/hyprtk-bar/config.json`.
 Open it from the bar's **right-click menu** (*Bar settings…*). Every control
 applies **live** on *Apply* — no bar restart (`README.md:345`).

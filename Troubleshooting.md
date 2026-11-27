@@ -1,5 +1,7 @@
 # Troubleshooting
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 Common problems and their fixes. The bar's own troubleshooting list is in
 [`README.md`](https://github.com/hyprtk/hyprtk-bar/blob/main/README.md#troubleshooting).
 
@@ -92,15 +94,16 @@ It provides the xlib/xfixes/xrandr typelibs GDK needs (`install.sh:602`).
 
 ---
 
-## gtk-layer-shell is too old
+## gtk4-layer-shell is too old or missing
 
-The bar needs **≥ 0.9**. Families below it (Debian ≤ 12, Ubuntu ≤ 24.04, Fedora
-≤ 40, openSUSE Leap 15.x, Alpine ≤ 3.20) get a warning and the source-build steps
-(`install.sh:190`):
+The bar needs **≥ 1.0** (`Gtk4LayerShell-1.0`). Debian and Ubuntu ≤ 24.04 ship no
+GI package at all; elsewhere the installer warns and prints the source-build
+steps (`install.sh:190`):
 
 ```bash
-git clone https://github.com/wmww/gtk-layer-shell
-cd gtk-layer-shell && meson build && ninja -C build && sudo ninja -C build install
+git clone https://github.com/wmww/gtk4-layer-shell
+cd gtk4-layer-shell && meson setup build -Dintrospection=true \
+  && ninja -C build && sudo ninja -C build install
 ```
 
 ---

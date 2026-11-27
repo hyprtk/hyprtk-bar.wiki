@@ -1,5 +1,7 @@
 # Modules
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 The bar is assembled from modules placed into three sections — **left**,
 **centre**, **right** — by the `layout` block in
 **[Configuration](Configuration)**. Each module is a widget cached in

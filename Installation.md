@@ -1,5 +1,10 @@
 # Installation
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
+> Nothing here should be installed: the suite no longer provisions the GTK bar,
+> and the package set it assumed (rofi, Thunar, …) has since left the desktop.
+
 hyprtk-bar installs itself with a single bundled script. This page covers the
 requirements, what the installer does, the flags, autostart and uninstall. For
 the per-distro dependency model see **[Portability](Portability)**; for the
@@ -13,7 +18,7 @@ script's internals see **[Installer Internals](Installer-Internals)**.
 | --- | --- |
 | A **Hyprland** session | The bar talks to the compositor through `hyprctl` and the Hyprland event socket (`PORTABILITY.md:3`) |
 | **Python ≥ 3.10** | The bar is a PyGObject application |
-| **GTK3** + **gtk-layer-shell** | GI typelibs — the bar anchors with the layer-shell protocol |
+| **GTK4** + **gtk4-layer-shell ≥ 1.0** | GI typelibs — the bar anchors with the layer-shell protocol |
 | **PyGObject** + **pycairo** | Installed from the distro, **not** pip (no binary wheels exist) |
 | **`dbus-next`** | Pure-Python; pip-installed into the venv |
 

@@ -1,5 +1,7 @@
 # Architecture
 
+> **Archived.** hyprtk-bar is retired — the desktop's bar is now **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt/wiki)**. This page documents the GTK4 bar and is kept for reference.
+
 hyprtk-bar is a **single long-running GTK process** that draws one layer-shell
 surface per monitor. This page is the principal-level map of how it is built.
 For the install side see **[Installer Internals](Installer-Internals)**; for how
@@ -125,8 +127,8 @@ The full module list and options live in **[Modules](Modules)**.
 
 From `PORTABILITY.md:10`:
 
-1. **GI typelibs** (system, required): `Gtk-3.0`, `Gdk-3.0`,
-   `GtkLayerShell-0.1`, `GLib-2.0`, `Pango-1.0`, `GdkPixbuf-2.0`, `cairo`.
+1. **GI typelibs** (system, required): `Gtk-4.0`, `Gdk-4.0`,
+   `Gtk4LayerShell-1.0`, `GLib-2.0`, `Pango-1.0`, `GdkPixbuf-2.0`, `cairo`.
    The bar loads GTK through PyGObject's GI, so the **typelib** packages matter,
    not `-dev` headers (except on Void/Alpine, where typelibs live in
    `-devel`/`-dev`).
